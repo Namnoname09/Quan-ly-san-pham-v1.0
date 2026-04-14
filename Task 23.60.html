@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nút bấm tải dữ liệu từ API</title>
+</head>
+
+<body>
+    <header>
+        <h1>🛍️ Product Viewer</h1>
+        <p>Tải và lọc sản phẩm từ DummyJSON API</p>
+    </header>
+
+    <!-- Controls: Button + Dropdown -->
+    <div class="controls">
+        <button id="btn-load">Tải sản phẩm</button>
+        <select id="select-category">
+            <option value="all">-- Chọn danh mục --</option>
+        </select>
+    </div>
+
+    <!-- Status message -->
+    <p id="status-msg" class="status-msg"></p>
+
+    <!-- Product list container -->
+    <div id="product-list"></div>
+
+    <!-- Module entry point -->
+    <script type="module" src="app.js" defer></script>
+</body>
+
+</html>
